@@ -1,7 +1,7 @@
-streamlit==1.38.0
-starlette==0.38.6
+streamlit
 langchain
 langchain-groq
 langchain-core
 langgraph
 python-dotenv
+anyio==3.7.1
