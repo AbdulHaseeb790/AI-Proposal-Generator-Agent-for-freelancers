@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
 load_dotenv(dotenv_path='D:\proposal_agent\.env')
-llm=ChatGroq(model='llama-3.3-70b-versatile')
+llm=ChatGroq(model="qwen/qwen3.6-27b")
 prompt=ChatPromptTemplate.from_template("""
 You are {name}, a professional freelancer with expertise in {skills}.
 Your hourly rate is {rate} per hour.
