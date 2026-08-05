@@ -1,7 +1,7 @@
+streamlit==1.38.0
+starlette==0.38.6
 langchain
 langchain-groq
 langchain-core
 langgraph
-streamlit>=1.40.0
-starlette>=0.40.0
 python-dotenv
